@@ -17,6 +17,8 @@ RS---A pin that connects to Pin13 of “Arduino Uno R3” to write data to the L
 E---A pin that connects to Pin11 of “Arduino Uno R3”. It is an enabling pin that, when supplied with low-level energy, causes the LCD module to execute relevant instructions.
 D4 to D7---Pins that read and write data connected to pin5 to pin2 of “Arduino Uno R3”.
 A and K---Pins that control the LED backlight connected to 220Ωresistor and GND respectively.
+Below is a sample building circuit.
+![](http://www.sunfounder.com/js/edit/attached/image/20150428/20150428151213_96128.png)
 
 **L293D**
 L293D is an H bridge motor driver which can independently control two DC motors. In my project I would apply one DC motor. I just use the left-side pins of L293D to connect my DC motor. The other side pins can be connected to another DC motor but not necessarily in my project. L293D has two pins Vcc1 and Vcc2 for power supply. Vcc2 is used to supply power for the motor and Vcc1 is used to supply power for the chip. Since I just use one small DC motor, I connect both pins to 5v power supply. For going further, I can connect Vcc2 to an external power supply if I apply a more powerful motor. 
