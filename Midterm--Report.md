@@ -6,7 +6,7 @@ My project plan is to build a temperature controlled fan using “Arduino Uno R3
 
 **DHT11**
 DHT11 is a basic digital temperature and humidity sensor. It uses a capacitive humidity sensor and a thermistor to measure the surrounding air. The DHT11 has three lines. One is for ground, one is for 5v power supply and one single data line. Through DHT11, I am able to collect the data of the external environment temperature. Then through the "Arduino Uno R3" microcontroller, the analyzed and processed data will be sent to the LCD liquid crystal display. 
-
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjs7u3ApLrLAhWC5iYKHUkSA3UQjRwIBw&url=http%3A%2F%2Fdomoticx.com%2Farduino-modules-temperatuur-en-luchtvochtigheid-sensor-module-dht11%2F&psig=AFQjCNHxjMXxoYfXxng4GFGX9wapTFxpfg&ust=1457842449812907)
 **LCD Character Display 16*2**
 LCD screen is an electronic display module. A 16*2 LCD display is very basic module and is very commonly used in various devices and circuits. I use this chip to display the value of the temperature collected by the DHT11 sensor. It has parallel ports to control several pins at the same time. Below is how I connect the LCD to “Arduino Uno R3”. Left sides are pins of LCD and right sides are pins of “Arduino Uno R3”.
 VSS: A pin that connects to GND
