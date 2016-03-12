@@ -16,8 +16,8 @@ VO---A pin that connects to a 10k potential to adjust the contrast of LCD 16*2
 RS---A pin that connects to Pin13 of “Arduino Uno R3” to write data to the LCD’s memory.
 E---A pin that connects to Pin11 of “Arduino Uno R3”. It is an enabling pin that, when supplied with low-level energy, causes the LCD module to execute relevant instructions.
 D4 to D7---Pins that read and write data connected to pin5 to pin2 of “Arduino Uno R3”.
-A and K---Pins that control the LED backlight connected to 220Ωresistor and GND respectively.
-Below is a sample building circuit.
+A and K---Pins that control the LED backlight connected to 220Ωresistor and GND respectively. Below is a sample building circuit.
+
 ![](http://api.ning.com/files/i8lDbHwHcLlJttcy7IVol2EaC3DkYlrn4AZqj9xNOFrqcSMdqvqvKD8d0v64*zLbYH3pMbs0lXueXqwkJQ4a0mBPSI1SGU8T/LCD_bb.png)
 
 
