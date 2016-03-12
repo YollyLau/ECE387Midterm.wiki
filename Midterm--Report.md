@@ -75,11 +75,7 @@ Basically, to test my project, I would use my finger to touch the DHT11 sensor. 
 My demo link is https://www.youtube.com/watch?v=wxk6_J8EzM8. Since the DHT11 sensor is really sensitive, the temperature value always jumps quickly. 
 
 **Cost(in dollars)**
-Arduino Uno R3	16.75
-DHT11	7.99
-Sunfounder Project Super Starter Kit 
-	35.99
-Total	60.73
+Arduino Uno R3 is 16.75. DHT11 is 7.99. Sunfounder Project Super Starter Kit is 35.99. The Total is 60.73.
 The Sunfounder Project Super Starter Kit I got has already included the L293D chip, one DC motor and many other basic materials for circuit building, even the fan leave. This kit looks pretty good for my project.
 
 **Application:**
