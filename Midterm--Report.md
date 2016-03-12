@@ -18,6 +18,7 @@ E---A pin that connects to Pin11 of “Arduino Uno R3”. It is an enabling pin 
 D4 to D7---Pins that read and write data connected to pin5 to pin2 of “Arduino Uno R3”.
 A and K---Pins that control the LED backlight connected to 220Ωresistor and GND respectively.
 Below is a sample building circuit.
+![](http://api.ning.com/files/i8lDbHwHcLlJttcy7IVol2EaC3DkYlrn4AZqj9xNOFrqcSMdqvqvKD8d0v64*zLbYH3pMbs0lXueXqwkJQ4a0mBPSI1SGU8T/LCD_bb.png)
 
 
 **L293D:**
@@ -71,10 +72,10 @@ void clockwise(int Speed)
 }
 Basically, to test my project, I would use my finger to touch the DHT11 sensor. By means of the touch, the values are clocked out over the single data line of DHT11. I set the temperature limit to 25℃ for the convenience of demo. Once the actual temperature value is greater than 25℃, the DC motor will start to rotate at a constant speed. Else, the DC motor will just stop.
 
-**Demo**
+**Demo:**
 My demo link is https://www.youtube.com/watch?v=wxk6_J8EzM8. Since the DHT11 sensor is really sensitive, the temperature value always jumps quickly. 
 
-**Cost(in dollars)**
+**Cost(in dollars):**
 Arduino Uno R3 is 16.75. DHT11 is 7.99. Sunfounder Project Super Starter Kit is 35.99. The Total is 60.73.
 The Sunfounder Project Super Starter Kit I got has already included the L293D chip, one DC motor and many other basic materials for circuit building, even the fan leave. This kit looks pretty good for my project.
 
