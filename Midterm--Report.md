@@ -84,6 +84,7 @@ The Sunfounder Project Super Starter Kit I got has already included the L293D ch
 
 **Application:**
 The most common application of this temperature controlled fan is cooling fan. Cooling fan is an important part of thermal management for high-power chips, such as CPUs, FPGAs and GPUs. It can dramatically reduce the heat of a high –speed chip to protect the computer system.
+
 ![](https://asktechdiva.files.wordpress.com/2010/07/aw.jpg)
 
 In summary, my project works well and pretty straight forward. But there still exists some problems that cannot be ignored. First, my project has nothing to do with the humidity value, so the DHT11 sensor might not be the best choice. Maybe I can use other kind of chips instead, such as LM35, which is just a temperature sensor and is cheaper than DHT11. During the demo, as I said, the temperature value jumps quickly, so the system is not that stable as I expected. When building the circuit, the LCD display is hard to be fixed. I have to use my finger to stick the cables and LCD strictly in case of poor contact. In the further, I would improve my project plan and avoid these problems as far as possible.
