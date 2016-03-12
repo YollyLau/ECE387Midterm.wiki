@@ -27,7 +27,7 @@ I use a low-power-supply DC motor to represent the rotating fan. Its rotating sp
 ![](http://www.sunfounder.com/js/edit/attached/image/dc%20motor%20sche.png)
 
 **Code and Explanation:**
-
+https://github.com/YollyLau/ECE387Midterm/blob/master/Ece387%20MidTerm%20Added%20Value
 Basically, to test my project, I would use my finger to touch the DHT11 sensor. By means of the touch, the values are clocked out over the single data line of DHT11. I set the temperature limit to 25℃ for the convenience of demo. Once the actual temperature value is greater than 25℃, the DC motor will start to rotate at a constant speed. Else, the DC motor will just stop.
 
 **Demo:**
