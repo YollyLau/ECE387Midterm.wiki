@@ -27,49 +27,7 @@ I use a low-power-supply DC motor to represent the rotating fan. Its rotating sp
 ![](http://www.sunfounder.com/js/edit/attached/image/dc%20motor%20sche.png)
 
 **Code and Explanation:**
-#include <DHT.h>    
-#include <LiquidCrystal.h>
-#define DHTPIN 8   
-#define DHTTYPE DHT11 
-DHT dht(DHTPIN, DHTTYPE);
-LiquidCrystal lcd(13, 11, 5, 4, 3, 2);
-const int motorIn1 = 6;  
-const int motorIn2 = 7; 
-int value=150;
-void setup() {
-pinMode(motorIn1,OUTPUT);  
-pinMode(motorIn2,OUTPUT);  
-Serial.begin(9600);
-lcd.begin(16, 2);
-dht.begin();
-}
-void loop() {
-float t = dht.readTemperature();
-if (isnan(t)) {
-  Serial.println("Failed to read from DHT");
-  }
-else {
-  lcd.setCursor(0,0);
-  lcd.print("Temp=");
-  lcd.print(t);
-  lcd.print(" *C");
-  delay(500);
- }
-  if (t>25){
-  value=150;
-  clockwise(value); 
-  delay(500);  
-  }
-else{
-  value=0;
-  clockwise(value); 
-}
-}
-void clockwise(int Speed)
-{
-  analogWrite(motorIn1,Speed);  
-  analogWrite(motorIn2,0);  
-}
+
 Basically, to test my project, I would use my finger to touch the DHT11 sensor. By means of the touch, the values are clocked out over the single data line of DHT11. I set the temperature limit to 25℃ for the convenience of demo. Once the actual temperature value is greater than 25℃, the DC motor will start to rotate at a constant speed. Else, the DC motor will just stop.
 
 **Demo:**
